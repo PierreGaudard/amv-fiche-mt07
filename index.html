@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Yamaha MT-07 : fiche technique, prix et assurance | AMV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green: #00AA50;
+    --green-dark: #008a40;
+    --black: #111;
+    --text: #1f1f1f;
+    --text-soft: #4a4a4a;
+    --muted: #888;
+    --border: #ececec;
+    --bg-soft: #f7f7f7;
+    --bg-card: #fafafa;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: #fff;
+    color: var(--text);
+    font-family: 'Montserrat', -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Header */
+  .header { border-bottom: 1px solid var(--border); padding: 20px 0; background: #fff; }
+  .header-inner {
+    max-width: 1200px; margin: 0 auto; padding: 0 24px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .logo { font-weight: 800; font-size: 30px; color: var(--green); letter-spacing: -0.5px; }
+  .logo-tag { font-size: 11px; color: var(--text); font-weight: 500; margin-left: 8px; text-transform: uppercase; letter-spacing: 0.8px; }
+  .nav { display: flex; gap: 32px; }
+  .nav a {
+    color: var(--green); text-decoration: none; font-weight: 700;
+    font-size: 13px; letter-spacing: 0.5px; text-transform: uppercase;
+  }
+
+  /* Container */
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  .container-wide { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  /* Breadcrumb */
+  .breadcrumb {
+    padding: 22px 0 12px;
+    font-size: 12px; color: var(--muted);
+    text-transform: uppercase; letter-spacing: 1px;
+  }
+  .breadcrumb a { color: var(--green); text-decoration: none; }
+
+  /* Titre principal */
+  .h1-block { padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
+  h1 {
+    font-size: 44px; line-height: 1.15;
+    color: var(--text); font-weight: 800;
+    margin: 0 0 10px; letter-spacing: -0.8px;
+  }
+  .article-meta {
+    color: var(--muted); font-size: 13px;
+    display: flex; gap: 18px; flex-wrap: wrap;
+  }
+  .article-meta span::before { content: '· '; margin-right: 4px; color: var(--border); }
+  .article-meta span:first-child::before { content: ''; margin: 0; }
+  .article-meta strong { color: var(--text); font-weight: 600; }
+
+  /* Hero image clean, taille raisonnable */
+  .hero-img {
+    width: 100%; max-width: 880px;
+    height: 340px; margin: 0 auto 40px;
+    object-fit: cover; display: block;
+    border-radius: 4px;
+  }
+
+  /* Stats clés (sous l'image) */
+  .key-stats {
+    display: grid; grid-template-columns: repeat(5, 1fr);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    margin: 0 auto 40px;
+    max-width: 1080px;
+  }
+  .key-stats .stat {
+    padding: 22px 16px;
+    text-align: center;
+    border-right: 1px solid var(--border);
+  }
+  .key-stats .stat:last-child { border-right: 0; }
+  .key-stats .stat .l {
+    font-size: 10.5px; color: var(--muted);
+    text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .key-stats .stat .v {
+    font-size: 22px; font-weight: 800;
+    color: var(--text); line-height: 1;
+  }
+  .key-stats .stat.highlight .v { color: var(--green); }
+
+  /* Auteur */
+  .author-card {
+    display: flex; gap: 14px; align-items: center;
+    padding: 16px 18px; background: var(--bg-soft);
+    border-radius: 6px;
+    margin: 0 0 30px;
+  }
+  .author-avatar {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--green); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 16px; flex-shrink: 0;
+  }
+  .author-info strong { display: block; color: var(--text); font-size: 14px; }
+  .author-info .role { color: var(--muted); font-size: 12px; margin-top: 2px; }
+
+  /* Intro et paragraphes */
+  .intro {
+    font-size: 16.5px; line-height: 1.75; color: var(--text-soft);
+    margin: 28px 0; padding: 0 0 0 16px;
+    border-left: 2px solid var(--green);
+  }
+  .intro strong { color: var(--text); font-weight: 700; }
+  p { margin: 0 0 16px; color: var(--text-soft); }
+  p strong { color: var(--text); }
+
+  /* Section title */
+  h2 {
+    font-size: 26px; color: var(--text); font-weight: 800;
+    margin: 50px 0 18px; letter-spacing: -0.3px;
+  }
+  h2 .h2-num {
+    display: inline-block; color: var(--green); font-weight: 700;
+    margin-right: 12px; font-size: 18px;
+    vertical-align: middle; padding-right: 12px;
+    border-right: 1px solid var(--border);
+  }
+
+  /* Specs */
+  .specs-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 20px;
+    margin: 20px 0 32px;
+  }
+  .specs-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .specs-card-head {
+    background: var(--bg-soft);
+    color: var(--text);
+    padding: 12px 18px;
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid var(--border);
+  }
+  .specs-card table { width: 100%; border-collapse: collapse; }
+  .specs-card td {
+    padding: 11px 18px; font-size: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .specs-card tr:last-child td { border-bottom: 0; }
+  .specs-card td:first-child { color: var(--muted); width: 50%; }
+  .specs-card td:last-child { font-weight: 600; color: var(--text); text-align: right; }
+
+  /* Performances en chiffres bruts (style "key figures" magazine) */
+  .perfs {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    margin: 24px 0 40px;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .perfs .p {
+    padding: 22px 16px;
+    text-align: center;
+    border-right: 1px solid var(--border);
+  }
+  .perfs .p:last-child { border-right: 0; }
+  .perfs .v { font-size: 26px; font-weight: 800; color: var(--text); line-height: 1; }
+  .perfs .l { font-size: 11px; color: var(--muted); margin-top: 8px; text-transform: uppercase; letter-spacing: 1px; font-weight: 600; }
+
+  /* SECTION ASSURANCE AMV - design éditorial, pas de bloc coloré */
+  .assurance-intro {
+    background: var(--bg-soft);
+    border-left: 3px solid var(--green);
+    padding: 18px 22px;
+    margin: 24px 0 32px;
+    font-size: 14px;
+    color: var(--text-soft);
+  }
+  .assurance-intro strong { color: var(--green-dark); font-weight: 700; }
+
+  /* Mini stats AMV (4 chiffres) - style infographie sobre */
+  .amv-stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin: 24px 0 32px;
+  }
+  .amv-stats .s {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 20px 22px;
+    background: #fff;
+  }
+  .amv-stats .s .label {
+    font-size: 10.5px; color: var(--muted);
+    text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600;
+    margin-bottom: 14px;
+  }
+  .amv-stats .s .num {
+    font-size: 32px; font-weight: 800; color: var(--green);
+    line-height: 1; margin-bottom: 8px;
+  }
+  .amv-stats .s .num .unit { font-size: 14px; color: var(--text-soft); font-weight: 600; margin-left: 4px; }
+  .amv-stats .s .note {
+    font-size: 12px; color: var(--muted); line-height: 1.5;
+  }
+
+  /* Tarifs par profil - visualisation en barres horizontales */
+  .tarifs-block {
+    margin: 32px 0;
+  }
+  .tarifs-head {
+    font-size: 14px; font-weight: 700; color: var(--text);
+    margin-bottom: 18px; text-transform: uppercase; letter-spacing: 1px;
+  }
+  .tarif-row {
+    display: grid; grid-template-columns: 200px 1fr 100px;
+    gap: 20px;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .tarif-row:last-child { border-bottom: 0; }
+  .tarif-label { font-size: 13px; color: var(--text); font-weight: 600; }
+  .tarif-label .sub { display: block; font-size: 11px; color: var(--muted); font-weight: 400; margin-top: 2px; }
+  .tarif-bar-wrap { background: var(--bg-soft); height: 24px; border-radius: 3px; overflow: hidden; }
+  .tarif-bar { height: 100%; background: var(--green); }
+  .tarif-price { font-size: 18px; font-weight: 800; color: var(--text); text-align: right; }
+  .tarif-price .unit { font-size: 12px; color: var(--muted); font-weight: 600; }
+
+  /* Source data */
+  .source-note {
+    font-size: 12px; color: var(--muted); font-style: italic;
+    margin-top: 20px;
+  }
+
+  /* CTA principal - SIMPLE et CLEAN */
+  .cta-main {
+    display: flex; flex-direction: column; align-items: center;
+    gap: 14px;
+    padding: 36px 24px;
+    background: var(--bg-soft);
+    border-radius: 6px;
+    margin: 36px 0 0;
+    text-align: center;
+  }
+  .cta-main .label {
+    font-size: 11px; color: var(--green-dark);
+    text-transform: uppercase; letter-spacing: 2px; font-weight: 700;
+  }
+  .cta-main h3 {
+    font-size: 22px; color: var(--text); margin: 0;
+    font-weight: 800; letter-spacing: -0.3px;
+  }
+  .cta-main p { font-size: 14px; color: var(--text-soft); margin: 0 0 4px; max-width: 540px; }
+  .cta-btn {
+    display: inline-block;
+    background: var(--green); color: #fff;
+    padding: 16px 36px; border-radius: 4px;
+    font-weight: 700; font-size: 14px;
+    text-transform: uppercase; letter-spacing: 0.8px;
+    text-decoration: none;
+    margin-top: 10px;
+  }
+  .cta-btn:hover { background: var(--green-dark); }
+
+  /* CTA inline simple */
+  .cta-inline {
+    border-left: 3px solid var(--green);
+    background: #fff;
+    padding: 18px 22px;
+    margin: 32px 0;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 20px;
+    border: 1px solid var(--border);
+    border-left-width: 3px;
+    border-radius: 4px;
+  }
+  .cta-inline-text strong { display: block; color: var(--text); font-size: 15px; margin-bottom: 2px; }
+  .cta-inline-text span { color: var(--text-soft); font-size: 13px; }
+  .cta-inline-btn {
+    background: var(--green); color: #fff;
+    padding: 11px 22px; border-radius: 4px;
+    font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px;
+    text-decoration: none; white-space: nowrap;
+  }
+  .cta-inline-btn:hover { background: var(--green-dark); }
+
+  /* FAQ */
+  .faq-item {
+    border-bottom: 1px solid var(--border); padding: 22px 0;
+  }
+  .faq-item:last-child { border-bottom: 0; }
+  .faq-item h3 {
+    margin: 0 0 10px; color: var(--text); font-size: 17px; font-weight: 700;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .faq-item h3::before {
+    content: 'Q'; display: inline-block;
+    width: 26px; height: 26px; border-radius: 50%;
+    background: var(--green); color: #fff;
+    text-align: center; line-height: 26px;
+    font-size: 12px; font-weight: 800;
+    flex-shrink: 0;
+  }
+  .faq-item p { margin: 0 0 0 38px; font-size: 14px; line-height: 1.7; color: var(--text-soft); }
+
+  /* Similar bikes */
+  .similar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin: 24px 0 40px; }
+  .similar-card {
+    border: 1px solid var(--border); padding: 0;
+    text-decoration: none; color: inherit;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #fff;
+    transition: border-color 0.15s, transform 0.15s;
+    display: block;
+  }
+  .similar-card:hover { border-color: var(--green); transform: translateY(-3px); }
+  .similar-card img {
+    width: 100%; height: 130px;
+    object-fit: cover; display: block;
+    background: var(--bg-soft);
+  }
+  .similar-card-body { padding: 14px 16px 16px; }
+  .similar-card .name { font-size: 14px; font-weight: 700; color: var(--text); }
+  .similar-card .price { font-size: 12px; color: var(--green-dark); font-weight: 700; margin-top: 6px; }
+  .similar-card .arrow { color: var(--green); font-size: 12px; margin-top: 8px; font-weight: 600; }
+
+  /* Footer */
+  .footer {
+    background: #fff; padding: 32px 0; margin-top: 60px;
+    text-align: center; color: var(--muted); font-size: 12px;
+    border-top: 1px solid var(--border);
+  }
+  .footer strong { color: var(--text); }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <div>
+      <span class="logo">AMV</span>
+      <span class="logo-tag">L'assurance de gagner</span>
+    </div>
+    <nav class="nav">
+      <a href="#">Moto</a><a href="#">Scooter</a><a href="#">Actualité assurance</a><a href="#">Quad</a><a href="#">Auto</a><a href="#">Camping car</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <div class="breadcrumb">
+    <a href="#">AMV</a> &nbsp;›&nbsp; <a href="#">Assurance Moto</a> &nbsp;›&nbsp; <a href="#">Yamaha</a> &nbsp;›&nbsp; MT-07
+  </div>
+  <div class="h1-block">
+    <h1>Yamaha MT-07 : fiche technique, prix et assurance</h1>
+  </div>
+</div>
+
+<!-- Image hero clean -->
+<div class="container-wide">
+  <img class="hero-img" src="yamaha-mt07.jpg" alt="Yamaha MT-07 2025 Ice Storm">
+</div>
+
+<!-- Stats clés en barre épurée -->
+<div class="container">
+  <div class="key-stats">
+    <div class="stat"><div class="l">Cylindrée</div><div class="v">689 cm³</div></div>
+    <div class="stat"><div class="l">Puissance</div><div class="v">73,4 ch</div></div>
+    <div class="stat"><div class="l">Poids</div><div class="v">184 kg</div></div>
+    <div class="stat"><div class="l">Prix neuf</div><div class="v">7 999 €</div></div>
+    <div class="stat highlight"><div class="l">Assurance AMV</div><div class="v">42 €/mois</div></div>
+  </div>
+
+  <p class="intro">La <strong>Yamaha MT-07</strong> est l'un des roadsters de cylindrée moyenne les plus vendus en France depuis 2014. Polyvalence, moteur CP2 bicylindre très souple, prix contenu : la moto plébiscitée par les jeunes permis A2 comme par les motards expérimentés. Elle équipe environ <strong>1 contrat AMV sur 12 chez les jeunes permis</strong>.</p>
+
+  <!-- FICHE TECHNIQUE -->
+  <h2><span class="h2-num">01</span>Fiche technique</h2>
+
+  <div class="specs-grid">
+    <div class="specs-card">
+      <div class="specs-card-head">Moteur et transmission</div>
+      <table>
+        <tr><td>Type</td><td>Bicylindre en ligne CP2</td></tr>
+        <tr><td>Cylindrée</td><td>689 cm³</td></tr>
+        <tr><td>Puissance max</td><td>73,4 ch à 8 750 tr/min</td></tr>
+        <tr><td>Couple max</td><td>67 Nm à 6 500 tr/min</td></tr>
+        <tr><td>Boîte de vitesses</td><td>6 rapports, chaîne</td></tr>
+        <tr><td>Consommation (WMTC)</td><td>4,3 L/100 km</td></tr>
+        <tr><td>Norme antipollution</td><td>Euro 5+</td></tr>
+      </table>
+    </div>
+
+    <div class="specs-card">
+      <div class="specs-card-head">Châssis et freins</div>
+      <table>
+        <tr><td>Cadre</td><td>Tubulaire double poutre acier</td></tr>
+        <tr><td>Suspension avant</td><td>Fourche inversée Ø 41 mm</td></tr>
+        <tr><td>Suspension arrière</td><td>Monoamortisseur, précharge réglable</td></tr>
+        <tr><td>Frein avant</td><td>2 disques Ø 298 mm, ABS</td></tr>
+        <tr><td>Frein arrière</td><td>Disque Ø 245 mm, ABS</td></tr>
+        <tr><td>Pneu avant / arrière</td><td>120/70 ZR17 / 180/55 ZR17</td></tr>
+        <tr><td>Modes de conduite</td><td>Sport, Street, Rain</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="specs-grid">
+    <div class="specs-card">
+      <div class="specs-card-head">Dimensions et capacités</div>
+      <table>
+        <tr><td>Empattement</td><td>1 400 mm</td></tr>
+        <tr><td>Hauteur de selle</td><td>805 mm</td></tr>
+        <tr><td>Garde au sol</td><td>140 mm</td></tr>
+        <tr><td>Réservoir</td><td>14 litres</td></tr>
+        <tr><td>Poids tous pleins</td><td>184 kg</td></tr>
+      </table>
+    </div>
+
+    <div class="specs-card">
+      <div class="specs-card-head">Infos commerciales</div>
+      <table>
+        <tr><td>Permis requis</td><td>A ou A2 (version 35 kW)</td></tr>
+        <tr><td>Coloris 2025</td><td>Cyan Storm, Midnight Black, Icon Performance</td></tr>
+        <tr><td>Révisions</td><td>1 000 km puis tous les 10 000 km</td></tr>
+        <tr><td>Garantie constructeur</td><td>2 ans pièces et main-d'œuvre</td></tr>
+        <tr><td>Prix neuf</td><td>7 999 €</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h2><span class="h2-num">02</span>Performances</h2>
+
+  <div class="perfs">
+    <div class="p"><div class="v">205 km/h</div><div class="l">Vitesse max</div></div>
+    <div class="p"><div class="v">3,8 s</div><div class="l">0 à 100 km/h</div></div>
+    <div class="p"><div class="v">4,3 L/100</div><div class="l">Consommation mixte</div></div>
+    <div class="p"><div class="v">325 km</div><div class="l">Autonomie estimée</div></div>
+  </div>
+
+  <!-- SECTION ASSURANCE AMV -->
+  <h2><span class="h2-num">03</span>Combien coûte l'assurance d'une MT-07 ?</h2>
+
+  <div class="assurance-intro">
+    Données issues de <strong>4 200 contrats MT-07 actifs chez AMV</strong> sur la période janvier 2024 à avril 2026. Tarif référence : motard 30 ans, permis A depuis 5+ ans, formule tous risques, sans malus.
+  </div>
+
+  <!-- 4 mini stats -->
+  <div class="amv-stats">
+    <div class="s">
+      <div class="label">Tarif moyen tous risques</div>
+      <div class="num">42 €<span class="unit">/mois</span></div>
+      <div class="note">Soit 504 €/an pour un profil de référence.</div>
+    </div>
+    <div class="s">
+      <div class="label">Sinistralité observée</div>
+      <div class="num">14 %</div>
+      <div class="note">Sous la moyenne du segment roadsters 600-800 cm³ (17 %).</div>
+    </div>
+    <div class="s">
+      <div class="label">Risque vol</div>
+      <div class="num">3<span class="unit">/5</span></div>
+      <div class="note">Antivol U et tracker GPS recommandés en zone urbaine dense.</div>
+    </div>
+    <div class="s">
+      <div class="label">Sinistre n°1</div>
+      <div class="num">42 %</div>
+      <div class="note">Chutes seul (ronds-points, gravillons), devant les chocs urbains (28 %).</div>
+    </div>
+  </div>
+
+  <!-- Tarifs par profil sous forme de barres horizontales -->
+  <div class="tarifs-block">
+    <div class="tarifs-head">Tarif moyen selon le profil</div>
+    <div class="tarif-row">
+      <div class="tarif-label">Motard senior 50+ ans<span class="sub">Tous risques</span></div>
+      <div class="tarif-bar-wrap"><div class="tarif-bar" style="width:50%"></div></div>
+      <div class="tarif-price">34 €<span class="unit">/mois</span></div>
+    </div>
+    <div class="tarif-row">
+      <div class="tarif-label">Motard expérimenté 30-50 ans<span class="sub">Tous risques, sans malus</span></div>
+      <div class="tarif-bar-wrap"><div class="tarif-bar" style="width:62%"></div></div>
+      <div class="tarif-price">42 €<span class="unit">/mois</span></div>
+    </div>
+    <div class="tarif-row">
+      <div class="tarif-label">Motard malussé<span class="sub">Coefficient 1,25, tous risques</span></div>
+      <div class="tarif-bar-wrap"><div class="tarif-bar" style="width:85%"></div></div>
+      <div class="tarif-price">58 €<span class="unit">/mois</span></div>
+    </div>
+    <div class="tarif-row">
+      <div class="tarif-label">Jeune permis<span class="sub">Moins de 3 ans, tiers étendu</span></div>
+      <div class="tarif-bar-wrap"><div class="tarif-bar" style="width:100%"></div></div>
+      <div class="tarif-price">68 €<span class="unit">/mois</span></div>
+    </div>
+  </div>
+
+  <div class="source-note">Source : base d'analyse AMV sur 4 200 contrats MT-07 actifs (janvier 2024 - avril 2026). Tarifs moyens observés, susceptibles de varier selon le code postal, la valeur déclarée et les garanties choisies.</div>
+
+  <!-- CTA principal -->
+  <div class="cta-main">
+    <div class="label">★ Votre devis personnalisé</div>
+    <h3>Obtenez votre tarif MT-07 en 2 minutes</h3>
+    <p>Devis gratuit et sans engagement. Tarif négocié en direct avec Yamaha Motor France pour les modèles MT-07 récents.</p>
+    <a href="#" class="cta-btn">Obtenir mon devis →</a>
+  </div>
+
+  <!-- FAQ -->
+  <h2><span class="h2-num">04</span>Questions fréquentes</h2>
+
+  <div class="faq-item">
+    <h3>Quel permis faut-il pour rouler en Yamaha MT-07 ?</h3>
+    <p>La MT-07 est disponible en version bridée 35 kW (47,5 ch) accessible au permis A2 dès 18 ans. La version full power 73,4 ch est accessible au permis A (à partir de 20 ans avec 2 ans de A2). Le passage A2 vers A se fait avec une formation 7h en moto-école.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>La Yamaha MT-07 est-elle une moto fiable ?</h3>
+    <p>Oui, le bicylindre CP2 a fait ses preuves depuis 2014. Sur les 4 200 MT-07 assurées chez AMV, le taux de panne mécanique reste très bas (moins de 2 % des sinistres). Les entretiens préconisés Yamaha sont à 1 000, 10 000 puis tous les 10 000 km.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Combien consomme une Yamaha MT-07 ?</h3>
+    <p>Yamaha annonce 4,3 L/100 km en cycle WMTC. En usage mixte route + ville, comptez 4,5 à 5,2 L/100 km, soit une autonomie réelle de 280 à 310 km avec le réservoir de 14 L.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Quel est le coût annuel total d'une MT-07 ?</h3>
+    <p>Selon les données AMV : assurance 504 €, entretien moyen 320 €, pneus 180 €, carburant 750 € (10 000 km/an). Total : <strong>1 754 €/an</strong>, soit 146 €/mois hors crédit ou amortissement de l'achat.</p>
+  </div>
+
+  <!-- CTA inline -->
+  <div class="cta-inline">
+    <div class="cta-inline-text">
+      <strong>Vous venez d'acheter une MT-07 ?</strong>
+      <span>Offre dédiée jeunes motards, tarif négocié avec Yamaha Motor France.</span>
+    </div>
+    <a href="#" class="cta-inline-btn">Tester nos tarifs →</a>
+  </div>
+
+  <!-- MODELES SIMILAIRES -->
+  <h2><span class="h2-num">05</span>Modèles similaires à comparer</h2>
+
+  <div class="similar">
+    <a href="#" class="similar-card">
+      <img src="yamaha-mt09.jpg" alt="Yamaha MT-09">
+      <div class="similar-card-body">
+        <div class="name">Yamaha MT-09</div>
+        <div class="price">Assurance dès 48 €/mois</div>
+        <div class="arrow">Voir la fiche →</div>
+      </div>
+    </a>
+    <a href="#" class="similar-card">
+      <img src="yamaha-tracer7.jpg" alt="Yamaha Tracer 7">
+      <div class="similar-card-body">
+        <div class="name">Yamaha Tracer 7</div>
+        <div class="price">Assurance dès 44 €/mois</div>
+        <div class="arrow">Voir la fiche →</div>
+      </div>
+    </a>
+    <a href="#" class="similar-card">
+      <img src="yamaha-xsr700.jpg" alt="Yamaha XSR 700">
+      <div class="similar-card-body">
+        <div class="name">Yamaha XSR 700</div>
+        <div class="price">Assurance dès 43 €/mois</div>
+        <div class="arrow">Voir la fiche →</div>
+      </div>
+    </a>
+    <a href="#" class="similar-card">
+      <img src="yamaha-mt03.jpg" alt="Yamaha MT-03">
+      <div class="similar-card-body">
+        <div class="name">Yamaha MT-03</div>
+        <div class="price">Assurance dès 38 €/mois</div>
+        <div class="arrow">Voir la fiche →</div>
+      </div>
+    </a>
+  </div>
+
+</div>
+
+<footer class="footer">
+  © 2026 <strong>AMV</strong> · L'assurance moto, scooter et quad depuis 1974
+</footer>
+
+</body>
+</html>
